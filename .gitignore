@@ -1,0 +1,12 @@
+plugged/
+swap/
+backupdir/
+undodir/
+*.swp
+*.swo
+.viminfo
+.netrwhist
+tags
+doc/tags
+*.bak
+*.bak.*
